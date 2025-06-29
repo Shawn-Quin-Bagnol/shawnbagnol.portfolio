@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shawn Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --dot-bg: white;
+      --dot-color: black;
+      --dot-size: 1px;
+      --dot-space: 22px;
+      --toggle-bg: #333;
+      --toggle-text: white;
+    }
+    [data-theme="dark"] {
+      --dot-bg: black;
+      --dot-color: white;
+      --toggle-bg: #f0f0f0;
+      --toggle-text: black;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    /* Hero dotted background */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, var(--dot-bg) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
+        linear-gradient(var(--dot-bg) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
+        var(--dot-color);
+      transition: background 0.3s ease;
+      color: var(--dot-color);
+    }
+    .toggle-container { position: absolute; top: 20px; right: 20px; z-index: 1000; }
+    .dark-mode-toggle {
+      background: var(--toggle-bg);
+      color: var(--toggle-text);
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .dark-mode-toggle:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+
+    /* Hero content */
+    .content {
+      position: relative; z-index: 10;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 100vh; text-align: center; padding: 20px; gap: 1rem;
+    }
+    .typewriter {
+      overflow: hidden; border-right: 4px solid currentColor; white-space: nowrap;
+      display: inline-block; font-size: 2.5rem; font-weight: bold;
+      animation: typing 3s steps(13) forwards, blink-caret .75s step-end infinite;
+    }
+    @keyframes typing { from { width: 0; } to { width: 13ch; } }
+    @keyframes blink-caret { 50% { border-color: transparent; } }
+
+    /* Section styling (excluding hero/footer) */
+    section:not(#hero):not(footer) {
+      background-color: var(--dot-bg) !important;
+      color: var(--dot-color) !important;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    section:not(#hero):not(footer) h2 { text-decoration: underline; }
+
+    /* Footer inverted colors */
+    footer {
+      background-color: var(--dot-color) !important;
+      color: var(--dot-bg) !important;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    footer p { text-decoration: underline; }
+
+    /* Tech stack grid: 4 columns, equal-size items */
+    #tech-stack .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+      justify-items: center;
+      align-items: center;
+    }
+    .tech-item {
+      display: flex; align-items: center; gap: 0.75rem;
+      width: 12rem;
+      padding: 1rem;
+      border: 2px solid currentColor; border-radius: 9999px;
+      font-size: 1rem;
+      justify-content: center;
+    }
+    .tech-item img { width: 1.75rem; height: 1.75rem; }
+  </style>
+</head>
+<body data-theme>
+
+  <!-- Hero Section -->
+  <section id="hero">
+      <!-- Navbar -->
+ <nav class="w-full py-6 px-6 flex items-center justify-center relative">
+  <!-- Centered links -->
+  <div class="flex space-x-8">
+    <a href="#about"      class="text-lg font-medium hover:underline">About Me</a>
+    <a href="#experience" class="text-lg font-medium hover:underline">Experience</a>
+    <a href="#tech-stack" class="text-lg font-medium hover:underline">Tech Stack</a>
+    <a href="#features"   class="text-lg font-medium hover:underline">Projects</a>
+    <a href="#contact"    class="text-lg font-medium hover:underline">Contact Me</a>
+  </div>
+
+  <!-- Right-aligned toggle, vertically centered -->
+  <button
+    class="absolute right-6  dark-mode-toggle px-4 py-2 rounded bg-gray-800 text-white"
+    onclick="toggleDarkMode()"
+  >
+    🌙 Dark Mode
+  </button>
+</nav>
+
+    <div class="content">
+      <h1>Hello, I’m Shawn Quin A. Bagnol</h1>
+      <h2 class="typewriter">Web Developer</h2>
+      <div style="display:flex; gap:1rem; margin-top:2rem;">
+        <a href="#download" class="border-2 border-current px-4 py-2 rounded transition">Download CV</a>
+        <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded transition">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="min-h-screen px-6 py-20 text-center">
+    <h2 class="text-3xl font-bold mb-8">About Me</h2>
+    <p class="max-w-3xl mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </section>
+
+
+  <!-- Experience -->
+  <section id="experience" class="min-h-screen px-6 py-20 text-center">
+    <h2 class="text-3xl font-bold mb-8">Experience</h2>
+    <div class="max-w-3xl mx-auto space-y-4 text-justify">
+      <p><strong>Web Developer Intern</strong> | Feb 2025 – May 2025</p>
+      <p><strong>Cerebro</strong></p>
+      <p>
+        Developed a custom Moodle plugin to automate generation of user/teacher activity reports. Features include role-specific dashboards, engagement metrics, exportable reports, and automated processes using Cron Jobs.
+      </p>
+      <p><strong>Tech Stack:</strong> PHP, MySQL, JavaScript, Node.js, Moodle</p>
+    </div>
+  </section>
+
+
+  <!-- Tech Stack -->
+  <section id="tech-stack" class="min-h-screen px-6 py-20 text-center">
+    <h2 class="text-3xl font-bold mb-8">Tech Stack</h2>
+    <div class="grid">
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">HTML</div>
+      <div class="tech-item"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS">Tailwind CSS</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">JavaScript</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">PHP</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">Python</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">Node.js</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">Flutter</div>
+      <div class="tech-item"><img src="https://www.vectorlogo.zone/logos/laravel/laravel-icon.svg" alt="Laravel">Laravel</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/moodle/moodle-original.svg" alt="Moodle">Moodle</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">Git</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">MySQL</div>
+      <div class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">PostgreSQL</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="features" class="min-h-screen px-6 py-20">
+  <h2 class="text-3xl font-bold mb-10 text-center">Projects</h2>
+  <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-12">
+    <!-- Project Card -->
+    <div class="flex flex-wrap items-center w-full lg:w-3/4">
+      <!-- Image container with colored background -->
+      <div class="relative w-full lg:w-1/2 h-96">
+        <div class="absolute inset-0 bg-[var(--dot-color)]"></div>
+        <div class="relative flex items-center justify-center h-full">
+          <img src="/path/to/project-screenshot.png" alt="Project Screenshot" class="h-80 object-cover" />
+        </div>
+      </div>
+      <!-- Info panel -->
+      <div class="w-full lg:w-1/2 p-6">
+        <h3 class="text-2xl font-semibold">Hungry FalCONs</h3>
+        <p class="mt-4 text-base">
+          An online food ordering platform for Adamson University. Built using PHP, Laravel, Node.js, MySQL, AJAX, reCAPTCHA, and Google OAuth.
+        </p>
+        <a href="https://github.com/username/lifeinvader" class="mt-6 inline-block text-blue-600 underline">
+          Learn more
+        </a>
+      </div>
+    </div>
+
+        <!-- Project Card  2-->
+    <div class="flex flex-wrap items-center w-full lg:w-3/4">
+ 
+      <!-- Info panel -->
+      <div class="w-full lg:w-1/2 p-6">
+        <h3 class="text-2xl font-semibold">The Digital Janitor</h3>
+        <p class="mt-4 text-base">
+          Automated file sorting script running in the background via PowerShell and Task Scheduler with toast notifications. Built using Python, PowerShell, VBScript, and win10toast.
+        </p>
+        <a href="https://github.com/username/lifeinvader" class="mt-6 inline-block text-blue-600 underline">
+          Learn more
+        </a>
+      </div>
+
+           <!-- Image container with colored background -->
+      <div class="relative w-full lg:w-1/2 h-96">
+        <div class="absolute inset-0 bg-[var(--dot-color)]"></div>
+        <div class="relative flex items-center justify-center h-full">
+          <img src="/path/to/project-screenshot.png" alt="Project Screenshot" class="h-80 object-cover" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="min-h-screen px-6 py-20 text-center">
+    <h2 class="text-3xl font-bold mb-10">Contact Me</h2>
+    <form class="w-full max-w-xl mx-auto space-y-6 p-8 rounded shadow">
+      <input type="text" placeholder="Name" class="w-full p-3 border rounded" required />
+      <input type="email" placeholder="Email" class="w-full p-3 border rounded" required />
+      <textarea placeholder="Message" class="w-full p-3 border rounded h-32" required></textarea>
+      <button type="submit" class="px-6 py-3 rounded w-full">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center">
+    <p>© 2025 Shawn Quin. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      const html = document.documentElement;
+      const btn = document.querySelector('.dark-mode-toggle');
+      if (html.getAttribute('data-theme') === 'dark') {
+        html.removeAttribute('data-theme');
+        btn.textContent = '🌙 Dark Mode';
+      } else {
+        html.setAttribute('data-theme', 'dark');
+        btn.textContent = '☀️ Light Mode';
+      }
+    }
+  </script>
+</body>
+</html>
