@@ -136,24 +136,74 @@
   </section>
 
   <!-- About Me -->
-  <section id="about" class="min-h-screen px-6 py-20 text-center">
-    <h2 class="text-3xl font-bold mb-8">About Me</h2>
-    <p class="max-w-3xl mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-  </section>
+<section id="about" class="min-h-screen px-6 py-20 text-center">
+  <h2 class="text-3xl font-bold mb-8">About Me</h2>
+
+  <div class="max-w-3xl mx-auto text-left space-y-12">
+    
+    <!-- Professional Summary -->
+    <div>
+      <h3 class="text-2xl font-semibold mb-2">Professional Summary</h3>
+      <p class="text-lg leading-relaxed">
+        To utilize my technical skills and problem-solving abilities in a dynamic IT team, contributing to organizational success while continuously learning.
+      </p>
+    </div>
+
+    <!-- Academic History & Certification -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <!-- Academic History -->
+      <div>
+        <h3 class="text-2xl font-semibold mb-2">Academic History</h3>
+        <p class="text-lg">
+          <strong>Adamson University</strong> | 2021 – 2025<br/>
+          Bachelor of Science in Information Technology<br/>
+          Dean’s Lister – 1<sup>st</sup> Semester (2024 – 2025)
+        </p>
+      </div>
+
+      <!-- Certification -->
+      <div>
+        <h3 class="text-2xl font-semibold mb-2">Certification</h3>
+        <p class="text-lg">
+          IT Specialist – Databases | 2023<br/>
+          Certiport
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 
 
   <!-- Experience -->
-  <section id="experience" class="min-h-screen px-6 py-20 text-center">
-    <h2 class="text-3xl font-bold mb-8">Experience</h2>
-    <div class="max-w-3xl mx-auto space-y-4 text-justify">
-      <p><strong>Web Developer Intern</strong> | Feb 2025 – May 2025</p>
-      <p><strong>Cerebro</strong></p>
-      <p>
-        Developed a custom Moodle plugin to automate generation of user/teacher activity reports. Features include role-specific dashboards, engagement metrics, exportable reports, and automated processes using Cron Jobs.
-      </p>
-      <p><strong>Tech Stack:</strong> PHP, MySQL, JavaScript, Node.js, Moodle</p>
-    </div>
-  </section>
+<section id="experience" class="min-h-screen px-6 py-20 text-center">
+  <h2 class="text-3xl font-bold mb-8">Experience</h2>
+  <div class="max-w-3xl mx-auto space-y-4 text-justify">
+    <p><strong>Web Developer Intern</strong> | Feb 2025 – May 2025</p>
+    <p><strong>Cerebro</strong></p>
+    <p>
+      Developed a custom Moodle plugin to automate generation of user/teacher activity reports. Features include role-specific dashboards, engagement metrics, exportable reports, and automated processes using Cron Jobs.
+    </p>
+    <p><strong>Tech Stack:</strong> PHP, MySQL, JavaScript, Node.js, Moodle</p>
+  </div>
+
+  <!-- Learn More button -->
+  <div class="mt-8">
+    <a
+      href="https://github.com/username/your-internship-project"
+      class="inline-flex items-center px-6 py-3 bg-black text-white font-semibold rounded-lg transition-colors duration-200 hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-100"
+    >
+      Learn More
+      <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+      </svg>
+    </a>
+  </div>
+</section>
+
 
 
   <!-- Tech Stack -->
@@ -179,53 +229,117 @@
   <section id="features" class="min-h-screen px-6 py-20">
   <h2 class="text-3xl font-bold mb-10 text-center">Projects</h2>
   <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-12">
-    <!-- Project Card -->
-    <div class="flex flex-wrap items-center w-full lg:w-3/4">
-      <!-- Image container with colored background -->
-      <div class="relative w-full lg:w-1/2 h-96">
-        <div class="absolute inset-0 bg-[var(--dot-color)]"></div>
-        <div class="relative flex items-center justify-center h-full">
-          <img src="/path/to/project-screenshot.png" alt="Project Screenshot" class="h-80 object-cover" />
-        </div>
-      </div>
-      <!-- Info panel -->
-      <div class="w-full lg:w-1/2 p-6">
-        <h3 class="text-2xl font-semibold">Hungry FalCONs</h3>
-        <p class="mt-4 text-base">
-          An online food ordering platform for Adamson University. Built using PHP, Laravel, Node.js, MySQL, AJAX, reCAPTCHA, and Google OAuth.
-        </p>
-        <a href="https://github.com/username/lifeinvader" class="mt-6 inline-block text-blue-600 underline">
-          Learn more
-        </a>
-      </div>
-    </div>
-
-        <!-- Project Card  2-->
-    <div class="flex flex-wrap items-center w-full lg:w-3/4">
  
-      <!-- Info panel -->
-      <div class="w-full lg:w-1/2 p-6">
-        <h3 class="text-2xl font-semibold">The Digital Janitor</h3>
-        <p class="mt-4 text-base">
-          Automated file sorting script running in the background via PowerShell and Task Scheduler with toast notifications. Built using Python, PowerShell, VBScript, and win10toast.
-        </p>
-        <a href="https://github.com/username/lifeinvader" class="mt-6 inline-block text-blue-600 underline">
-          Learn more
-        </a>
+<!-- Project Card -->
+<div class="flex flex-wrap items-stretch w-full max-w-6xl mx-auto bg-white rounded-2xl shadow-lg overflow-hidden">
+  <!-- Image container with colored background -->
+  <div class="relative w-full lg:w-3/5 min-h-[400px] lg:min-h-[500px]">
+    <div class="absolute inset-0 bg-gradient-to-br from-[var(--dot-color)] to-[var(--dot-color)]/80"></div>
+    <div class="relative flex items-center justify-center h-full p-8">
+      <img 
+        src="assets/img/Hungry-FalCONs.png" 
+        alt="Project Screenshot" 
+        class="max-h-full max-w-full object-contain rounded-lg shadow-2xl" 
+      />
+    </div>
+  </div>
+  
+  <!-- Info panel -->
+  <div class="w-full lg:w-2/5 p-8 lg:p-12 flex flex-col justify-center bg-white">
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
+          Hungry FalCONs
+        </h3>
+        <div class="w-16 h-1 bg-[var(--dot-color)] mt-4 rounded-full"></div>
       </div>
+      
+      <p class="text-lg text-gray-600 leading-relaxed">
+        An online food ordering platform for Adamson University. Built using PHP, Laravel, Node.js, MySQL, AJAX, reCAPTCHA, and Google OAuth.
+      </p>
+      
+      <div class="flex flex-wrap gap-2 mt-4">
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">PHP</span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Laravel</span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Node.js</span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">MySQL</span>
+      </div>
+      
+      <div class="flex gap-4 pt-4">
+        <a
+  href="https://github.com/username/lifeinvader"
+  class="inline-flex items-center px-6 py-3 bg-black text-white font-semibold rounded-lg transition-colors duration-200 hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-100"
+>
+  Learn More
+  <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+    </path>
+  </svg>
+</a>
 
-           <!-- Image container with colored background -->
-      <div class="relative w-full lg:w-1/2 h-96">
-        <div class="absolute inset-0 bg-[var(--dot-color)]"></div>
-        <div class="relative flex items-center justify-center h-full">
-          <img src="/path/to/project-screenshot.png" alt="Project Screenshot" class="h-80 object-cover" />
-        </div>
       </div>
     </div>
   </div>
+</div>
+
+        <!-- Project Card  2-->
+<div class="flex flex-wrap items-stretch w-full max-w-6xl mx-auto bg-white rounded-2xl shadow-lg overflow-hidden">
+  <!-- Info panel (left side) -->
+  <div class="w-full lg:w-2/5 p-8 lg:p-12 flex flex-col justify-center bg-white">
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
+          The Digital Janitor
+        </h3>
+        <div class="w-16 h-1 bg-[var(--dot-color)] mt-4 rounded-full"></div>
+      </div>
+      
+      <p class="text-lg text-gray-600 leading-relaxed">
+        Automated file sorting script running in the background via PowerShell and Task Scheduler with toast notifications. Built using Python, PowerShell, VBScript, and win10toast.
+      </p>
+      
+      <div class="flex flex-wrap gap-2 mt-4">
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Python</span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">PowerShell</span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">VBScript</span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">win10toast</span>
+      </div>
+      
+      <div class="flex gap-4 pt-4">
+      <a
+        href="https://github.com/username/lifeinvader"
+        class="inline-flex items-center px-6 py-3 bg-black text-white font-semibold rounded-lg transition-colors duration-200 hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-100"
+      >
+        Learn More
+        <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+          </path>
+        </svg>
+      </a>
+
+      </div>
+    </div>
+  </div>
+  
+  <!-- Image container with colored background (right side) -->
+  <div class="relative w-full lg:w-3/5 min-h-[400px] lg:min-h-[500px]">
+    <div class="absolute inset-0 bg-gradient-to-bl from-[var(--dot-color)] to-[var(--dot-color)]/80"></div>
+    <div class="relative flex items-center justify-center h-full p-8">
+      <img 
+        src="assets/img/Python.png" 
+        alt="The Digital Janitor Screenshot" 
+        class="max-h-full max-w-full object-contain rounded-lg shadow-2xl" 
+      />
+    </div>
+  </div>
+  </div>
+  </div>
 </section>
 
-  <!-- Contact -->
+
+<!-- Contact -->
   <section id="contact" class="min-h-screen px-6 py-20 text-center">
     <h2 class="text-3xl font-bold mb-10">Contact Me</h2>
     <form class="w-full max-w-xl mx-auto space-y-6 p-8 rounded shadow">
@@ -235,6 +349,10 @@
       <button type="submit" class="px-6 py-3 rounded w-full">Send</button>
     </form>
   </section>
+
+
+
+
 
   <!-- Footer -->
   <footer class="py-6 text-center">
