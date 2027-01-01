@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yakult Inventory System | SQ.Tech</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  </script>
+</head>
+<body>
+  <main class="max-w-5xl mx-auto px-6 py-12">
+    <a href="index.html#projects" class="font-medium" style="color: var(--accent-primary);">&larr; Back to projects</a>
+    <h1 class="text-4xl font-bold mt-6 mb-4" style="color: var(--text-primary);">Yakult Inventory System</h1>
+    <p class="text-lg mb-10" style="color: var(--text-secondary);">
+      Screenshots of the desktop app and the web Request Portal. All names and records shown are made up, and the source code is private.
+    </p>
+    <div class="space-y-10">
+      <figure class="card rounded-2xl p-4 md:p-6">
+        <a href="assets/img/yakult/home.png"><img src="assets/img/yakult/home.png" alt="Home screen, with sample data" class="w-full rounded-xl" /></a>
+        <figcaption class="mt-4">
+          <h2 class="text-xl font-bold" style="color: var(--accent-primary);">Home screen</h2>
+          <p style="color: var(--text-secondary);">The starting point of the desktop app, with a tile for each system.</p>
+        </figcaption>
+      </figure>
+      <figure class="card rounded-2xl p-4 md:p-6">
+        <a href="assets/img/yakult/items.png"><img src="assets/img/yakult/items.png" alt="Inventory items, with sample data" class="w-full rounded-xl" /></a>
+        <figcaption class="mt-4">
+          <h2 class="text-xl font-bold" style="color: var(--accent-primary);">Inventory items</h2>
+          <p style="color: var(--text-secondary);">Search, filter and manage equipment, with its serial number, stock and condition.</p>
+        </figcaption>
+      </figure>
+      <figure class="card rounded-2xl p-4 md:p-6">
+        <a href="assets/img/yakult/renewals.png"><img src="assets/img/yakult/renewals.png" alt="License renewals, with sample data" class="w-full rounded-xl" /></a>
+        <figcaption class="mt-4">
+          <h2 class="text-xl font-bold" style="color: var(--accent-primary);">License renewals</h2>
+          <p style="color: var(--text-secondary);">Shows which licenses and service contracts have expired or will expire soon.</p>
+        </figcaption>
+      </figure>
+      <figure class="card rounded-2xl p-4 md:p-6">
+        <a href="assets/img/yakult/request-history.png"><img src="assets/img/yakult/request-history.png" alt="Request history (web), with sample data" class="w-full rounded-xl" /></a>
+        <figcaption class="mt-4">
+          <h2 class="text-xl font-bold" style="color: var(--accent-primary);">Request history (web)</h2>
+          <p style="color: var(--text-secondary);">Employees request printer cartridges online and follow the status.</p>
+        </figcaption>
+      </figure>
+      <figure class="card rounded-2xl p-4 md:p-6">
+        <a href="assets/img/yakult/approval.png"><img src="assets/img/yakult/approval.png" alt="Supervisor approval (web), with sample data" class="w-full rounded-xl" /></a>
+        <figcaption class="mt-4">
+          <h2 class="text-xl font-bold" style="color: var(--accent-primary);">Supervisor approval (web)</h2>
+          <p style="color: var(--text-secondary);">A supervisor reviews and signs each cartridge request for their department.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>
